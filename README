@@ -55,10 +55,11 @@ NavigationContainer
 ## Estructura del Proyecto
 
 ```text
-laboratorio-1-DS/
+laboratorio-2-DS/
 │
 ├── src/
-│   ├── components/
+│   ├── context/
+    │   └── MemoriesContext.ts
 │   │
 │   ├── data/
 │   │   └── destinations.ts
@@ -107,7 +108,7 @@ La separación entre archivos de navegación y pantallas responde al requerimien
 Clonar o descomprimir el proyecto y entrar a la carpeta principal:
 
 ```bash
-cd laboratorio-1-DS
+cd laboratorio-2-DS
 ```
 
 Instalar las dependencias:
@@ -186,4 +187,4 @@ Aplicación móvil desarrollada con React Native y Expo para registrar recuerdos
 1. Clonar el repositorio:
 
 ```bash
-git clone URL_DEL_REPOSITORIO
+git clone https://github.com/deiv100002/laboratorio-2-DS
