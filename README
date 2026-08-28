@@ -26,6 +26,8 @@ El laboratorio requiere combinar múltiples tipos de navegación dentro de una s
 * Íconos mediante Expo Vector Icons.
 * Tema de colores centralizado.
 * Diseño adaptable utilizando Flexbox y componentes de React Native.
+* Tomar fotos.
+* Guardar fotos de recuerdo,
 
 ## Arquitectura de Navegación
 
