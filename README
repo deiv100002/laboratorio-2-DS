@@ -1,6 +1,6 @@
 # Travel Explorer
 
-Aplicación móvil desarrollada con **React Native**, **Expo** y **TypeScript** para el Laboratorio 1 del curso **Programación para Dispositivos Móviles (TPA-4001)**.
+Aplicación móvil desarrollada con **React Native**, **Expo** y **TypeScript** para el Laboratorio 1 y 2 del curso **Programación para Dispositivos Móviles (TPA-4001)**.
 
 ## Descripción
 
@@ -26,6 +26,8 @@ El laboratorio requiere combinar múltiples tipos de navegación dentro de una s
 * Íconos mediante Expo Vector Icons.
 * Tema de colores centralizado.
 * Diseño adaptable utilizando Flexbox y componentes de React Native.
+* Tomar fotos.
+* Guardar fotos de recuerdo,
 
 ## Arquitectura de Navegación
 
@@ -55,10 +57,11 @@ NavigationContainer
 ## Estructura del Proyecto
 
 ```text
-laboratorio-1-DS/
+laboratorio-2-DS/
 │
 ├── src/
-│   ├── components/
+│   ├── context/
+    │   └── MemoriesContext.ts
 │   │
 │   ├── data/
 │   │   └── destinations.ts
@@ -70,10 +73,12 @@ laboratorio-1-DS/
 │   │
 │   ├── screens/
 │   │   ├── AboutScreen.tsx
+        ├── CaptureMemoryScreen.tsx
 │   │   ├── DestinationDetailScreen.tsx
 │   │   ├── DestinationsScreen.tsx
 │   │   ├── FavoritesScreen.tsx
 │   │   ├── HomeScreen.tsx
+        ├── MemoriesScreen.tsx
 │   │   └── ProfileScreen.tsx
 │   │
 │   ├── theme/
@@ -105,7 +110,7 @@ La separación entre archivos de navegación y pantallas responde al requerimien
 Clonar o descomprimir el proyecto y entrar a la carpeta principal:
 
 ```bash
-cd laboratorio-1-DS
+cd laboratorio-2-DS
 ```
 
 Instalar las dependencias:
@@ -156,6 +161,32 @@ Deiver Sánchez
 
 Programación para Dispositivos Móviles — TPA-4001
 
-## Laboratorio
+# Laboratorio 2 - Travel Explorer Geographic Journal
 
-Laboratorio 1: Estructuras de Navegación Complejas
+Aplicación móvil desarrollada con React Native y Expo para registrar recuerdos de viaje utilizando cámara y ubicación GPS.
+
+## Funcionalidades
+
+- Solicitud y manejo de permisos de cámara.
+- Solicitud y manejo de permisos de ubicación.
+- Captura de fotografías desde el dispositivo.
+- Obtención de latitud y longitud al momento de tomar la foto.
+- Registro de una descripción para cada recuerdo.
+- Visualización de las fotografías guardadas.
+- Manejo de estado compartido mediante Context API.
+
+## Tecnologías
+
+- React Native
+- Expo
+- Expo Camera
+- Expo Location
+- React Navigation
+- TypeScript
+
+## Cómo ejecutar el proyecto
+
+1. Clonar el repositorio:
+
+```bash
+git clone https://github.com/deiv100002/laboratorio-2-DS

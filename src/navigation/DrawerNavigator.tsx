@@ -1,5 +1,7 @@
 import { createDrawerNavigator } from '@react-navigation/drawer';
 import { Ionicons } from '@expo/vector-icons';
+import CaptureMemoryScreen from '../screens/CaptureMemoryScreen';
+import MemoriesScreen from '../screens/MemoriesScreen';
 
 import HomeScreen from '../screens/HomeScreen';
 import TabNavigator from './TabNavigator';
@@ -50,7 +52,35 @@ export default function DrawerNavigator() {
           ),
         }}
       />
+        <Drawer.Screen
+  name="CaptureMemory"
+  component={CaptureMemoryScreen}
+  options={{
+    title: 'Capture Memory',
+    drawerIcon: ({ color, size }) => (
+      <Ionicons
+        name="camera-outline"
+        size={size}
+        color={color}
+      />
+    ),
+  }}
+/>
 
+<Drawer.Screen
+  name="Memories"
+  component={MemoriesScreen}
+  options={{
+    title: 'My Memories',
+    drawerIcon: ({ color, size }) => (
+      <Ionicons
+        name="images-outline"
+        size={size}
+        color={color}
+      />
+    ),
+  }}
+/>
       <Drawer.Screen
         name="About"
         component={AboutScreen}
